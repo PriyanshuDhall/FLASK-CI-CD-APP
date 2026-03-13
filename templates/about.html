@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Flask Docker CI/CD App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="nav-brand">🐳 FlaskCI App</div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/health">Health Check</a>
+        </div>
+    </nav>
+
+    <div class="about-container">
+        <h1>About This Project</h1>
+        <p class="subtitle">A fully containerized Flask application with a complete DevOps pipeline.</p>
+
+        <div class="tech-section">
+            <h2>Tech Stack & Pipeline</h2>
+            <div class="tech-grid">
+                <div class="tech-item"><span class="tag">Python 3.11</span> Core language</div>
+                <div class="tech-item"><span class="tag">Flask</span> Web framework</div>
+                <div class="tech-item"><span class="tag">Docker</span> Containerization</div>
+                <div class="tech-item"><span class="tag">GitHub Actions</span> CI/CD automation</div>
+                <div class="tech-item"><span class="tag">Gunicorn</span> Production WSGI server</div>
+                <div class="tech-item"><span class="tag">pytest</span> Unit testing</div>
+            </div>
+        </div>
+
+        <div class="pipeline-section">
+            <h2>CI/CD Pipeline Flow</h2>
+            <div class="pipeline">
+                <div class="step">📝<br>Code Commit</div>
+                <div class="arrow">→</div>
+                <div class="step">🔍<br>Lint & Test</div>
+                <div class="arrow">→</div>
+                <div class="step">🐳<br>Docker Build</div>
+                <div class="arrow">→</div>
+                <div class="step">📦<br>Push Image</div>
+                <div class="arrow">→</div>
+                <div class="step">🚀<br>Deploy</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Built with Flask · Docker · GitHub Actions</p>
+    </footer>
+</body>
+</html>

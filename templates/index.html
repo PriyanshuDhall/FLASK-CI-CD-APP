@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Docker CI/CD App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="nav-brand">🐳 FlaskCI App</div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/health">Health Check</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="badge">🚀 Dockerized + CI/CD Enabled</div>
+        <h1>Flask Application</h1>
+        <p>A production-ready Flask web application containerized with Docker and automated via GitHub Actions CI/CD pipeline.</p>
+        <div class="buttons">
+            <a href="/health" class="btn btn-primary">Check Health</a>
+            <a href="/about" class="btn btn-secondary">Learn More</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <div class="icon">🐍</div>
+            <h3>Flask Backend</h3>
+            <p>Lightweight Python web framework powering the application with clean routing and blueprints.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🐳</div>
+            <h3>Dockerized</h3>
+            <p>Fully containerized for consistent, portable deployment across any environment.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">⚙️</div>
+            <h3>CI/CD Pipeline</h3>
+            <p>Automated build, test, and Docker image creation on every code commit via GitHub Actions.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🔄</div>
+            <h3>Version Control</h3>
+            <p>Structured Git workflow with GitHub for collaborative and traceable development.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Built with Flask · Docker · GitHub Actions</p>
+    </footer>
+</body>
+</html>
